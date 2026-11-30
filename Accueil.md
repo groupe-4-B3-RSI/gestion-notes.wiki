@@ -14,12 +14,12 @@ Elle permet notamment de calculer :
 
 Le projet Gestion-notes est réalisé par une équipe de cinq membres ayant des responsabilités complémentaires.
 
-Nom	    GitHub	         Rôle
-Borel   haibonwa-borel       Lead, setup, release
-Alan    Alan-ESM	     Hooks Git, CONTRIBUTING
-Tiako   Tiako123             Développement Python
-Josais  JosaisMelvin	     GitHub Actions
-Boukari BoukariRayan	     Wiki, site, Projects
+NOM           GitHub             Rôle
+Borel      haibonwa-borel     Lead, setup, release
+Alan       Alan-ESM           Hooks Git, CONTRIBUTING
+Tiako      Tiako123           Développement Python
+Josais     JosaisMelvin       GitHub Actions
+Boukari    BoukariRayan       Wiki, site, Projects
 
 
 Objectifs du projet
