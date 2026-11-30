@@ -10,6 +10,18 @@ Elle permet notamment de calculer :
 * Les mentions obtenues.
 * Le classement de la promotion.
 
+Équipe du projet
+
+Le projet Gestion-notes est réalisé par une équipe de cinq membres ayant des responsabilités complémentaires.
+
+Nom	    GitHub	         Rôle
+Borel   haibonwa-borel       Lead, setup, release
+Alan    Alan-ESM	     Hooks Git, CONTRIBUTING
+Tiako   Tiako123             Développement Python
+Josais  JosaisMelvin	     GitHub Actions
+Boukari BoukariRayan	     Wiki, site, Projects
+
+
 Objectifs du projet
 
 * Faciliter le traitement des notes.
