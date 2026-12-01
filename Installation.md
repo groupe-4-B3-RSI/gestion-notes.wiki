@@ -1,46 +1,57 @@
-Guide d’installation de Gestion-notes
+# Installation
 
-1. Prérequis
+## Prérequis
 
-Avant d’installer le projet, il faut disposer de :
+- Python 3.10 ou plus récent
+- Git
+- Un terminal de commandes
 
-* Python 3 installé sur l’ordinateur.
-* Git pour récupérer le dépôt.
-* Un terminal de commandes.
-* Une connexion Internet pour installer les dépendances.
+## Installer le projet
 
-2. Récupération du projet
+```bash
+git clone https://github.com/groupe-4-B3-RSI/gestion-notes.git
+cd gestion-notes
+python -m venv .venv
+```
 
-Ouvrir un terminal et exécuter : git clone https://github.com/groupe-4-B3-RSI/gestion-notes.git
+Active l’environnement virtuel :
 
-Entrer dans le dossier : cd gestion-notes
+```bash
+# Windows avec Git Bash
+source .venv/Scripts/activate
 
-3. Création de l’environnement virtuel
+# Linux ou macOS
+source .venv/bin/activate
+```
 
-Exécuter : python -m venv .venv
+Installe l’application et les outils de développement :
 
-4. Activation de l’environnement virtuel
+```bash
+pip install -e ".[dev]"
+```
 
-Sous Windows avec Git Bash : source .venv/Scripts/activate
+## Gérer les étudiants et leurs notes
 
-Sous Linux ou macOS : source .venv/bin/activate
+Lance le menu interactif avec le chemin du fichier CSV à utiliser :
 
-5. Installation des dépendances
+```bash
+python -m gestion_notes donnees/mes-notes.csv --gerer
+```
 
-Exécuter : pip install -e ".[dev]"
+Le menu permet de consulter les étudiants, d’en ajouter, de modifier ou supprimer leurs notes et d’afficher le classement. Les changements sont sauvegardés automatiquement dans le CSV après chaque opération validée. Si le fichier n’existe pas, il est créé lors du premier ajout.
 
-6. Lancement de l’application
+Saisis les notes séparées par des points-virgules, par exemple `12;14,5;16`. Les notes doivent être entre 0 et 20. Pour le détail, consulte [[Gestion-des-notes]].
 
-Pour analyser le fichier CSV d’exemple : python -m gestion_notes donnees/exemple.csv
+## Calculer ou exporter un classement
 
-Pour exporter le classement : python -m gestion_notes donnees/exemple.csv --export classement.csv
+```bash
+python -m gestion_notes donnees/exemple.csv
+python -m gestion_notes donnees/exemple.csv --export classement.csv
+```
 
-7. Vérification du fonctionnement
+## Vérifier le projet
 
-Pour lancer les tests : pytest
-
-Pour vérifier la qualité du code : ruff check .
-
-8. Conclusion
-
-Après ces étapes, le projet Gestion-notes est installé et prêt à être utilisé.
+```bash
+pytest
+ruff check .
+```
