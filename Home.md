@@ -10,3 +10,5 @@ Documentation de l’application Python de gestion des notes, moyennes, mentions
 - [[Historique-des-versions]] — changements entre les releases v1.0.0 et v1.4.0
 - [[Conventions-de-l'équipe]] — branches, commits et revues
 - [[Journal-des-incidents]] — suivi des incidents du projet
+- [[Critique-de-notre-automatisation-IA]] — Critique de l'automatisation IA
+
