@@ -5,6 +5,15 @@ Présentation du projet
 Gestion-notes est une application développée en Python permettant de traiter les résultats scolaires d’une promotion à partir d’un fichier CSV.
 
 Elle permet notamment de calculer :
+Elle permet aussi de gérer les étudiants et leurs notes depuis un menu interactif au clavier. Les ajouts, modifications et suppressions validés sont enregistrés immédiatement dans le fichier CSV.
+
+Pour ouvrir le menu :
+
+```bash
+python -m gestion_notes donnees/mes-notes.csv --gerer
+```
+
+La commande de calcul classique reste disponible sans `--gerer`.
 
 * Les moyennes des étudiants.
 * Les mentions obtenues.
